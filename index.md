@@ -19,6 +19,7 @@ On My Word is an app for iPhone and iPad that keeps chosen apps locked until the
 - Backups you make with Apple, and information Apple gives to developers, are described below.
 
 ## What the app stores on your device
+
 | What | Why | How long |
 | --- | --- | --- |
 | Tasks: name, length, days of the week, how they can be completed, and the date each was added | To show and check the day's tasks | Until you delete the app. Archiving a task hides it and keeps its history |
