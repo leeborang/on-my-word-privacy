@@ -1,16 +1,16 @@
 ---
-title: On My Word Privacy Policy
+title: Twomallo Privacy Policy
 lang: en
 ---
 
 [한국어](ko/)
 
 
-# On My Word Privacy Policy
+# Twomallo Privacy Policy
 
-Effective date: December 1, 2026
+Effective date: December 4, 2026
 
-On My Word is an app for iPhone and iPad that keeps chosen apps locked until the day's tasks are done. This policy explains what the app stores and where. It is provided by Kyeongmi Lee ("we").
+Twomallo is an app for iPhone and iPad that keeps chosen apps locked until the day's tasks are done. This policy explains what the app stores and where. It is provided by Kyeongmi Lee ("we").
 
 ## In short
 - The app has no account and no server of ours. What you enter and what the app records stays on your device; the app doesn't send it to us.
@@ -80,7 +80,7 @@ If you contact us, we use your message and address to answer you.
 We will publish changes at this address and update the effective date.
 
 ## Privacy officer
-Kyeongmi Lee, leeborang@gmail.com
+Kyeongmi Lee, klee.ark@gmail.com
 
 ## Contact
-leeborang@gmail.com
+klee.ark@gmail.com

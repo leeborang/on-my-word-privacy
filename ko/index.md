@@ -1,16 +1,16 @@
 ---
-title: On My Word 개인정보 처리방침
+title: 투멜로 개인정보 처리방침
 lang: ko
 ---
 
 [English](../)
 
 
-# On My Word 개인정보 처리방침
+# 투멜로 개인정보 처리방침
 
-시행일: 2026년 12월 1일
+시행일: 2026년 12월 4일
 
-On My Word는 그날의 할 일을 끝낼 때까지 선택한 앱을 잠가 두는 iPhone·iPad 앱입니다. 이 방침은 앱이 무엇을 어디에 저장하는지 설명합니다. 제공자는 Kyeongmi Lee(이하 "저희")입니다.
+투멜로는 그날의 할 일을 끝낼 때까지 선택한 앱을 잠가 두는 iPhone·iPad 앱입니다. 이 방침은 앱이 무엇을 어디에 저장하는지 설명합니다. 제공자는 Kyeongmi Lee(이하 "저희")입니다.
 
 ## 요약
 - 앱에는 계정이 없고 저희 서버도 없습니다. 입력한 내용과 앱이 기록한 내용은 기기에만 있으며, 앱이 저희에게 보내지 않습니다.
@@ -80,7 +80,7 @@ Apple은 기기 설정에서 공유에 동의한 사용자의 비정상 종료 �
 변경 내용은 이 주소에 게시하고 시행일을 고칩니다.
 
 ## 개인정보 보호책임자
-Kyeongmi Lee, leeborang@gmail.com
+Kyeongmi Lee, klee.ark@gmail.com
 
 ## 연락처
-leeborang@gmail.com
+klee.ark@gmail.com
